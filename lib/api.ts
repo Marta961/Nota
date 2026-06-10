@@ -1,10 +1,11 @@
+import { API_BASE_URL } from '@/constants/api'
 import { DEFAULT_IDEA_COLOR } from '@/constants/ideaColors'
 import { getAuthToken } from '@/lib/authStorage'
 import type { ChecklistItem, ChecklistNote } from '@/types/checklist'
 import type { IdeaNote } from '@/types/idea'
 import type { Note } from '@/types/note'
 
-const BASE_URL = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3000/api'
+const BASE_URL = API_BASE_URL || 'http://localhost:3000/api'
 
 export type ApiChecklistItem = {
   id: string
